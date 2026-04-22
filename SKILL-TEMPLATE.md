@@ -1,6 +1,6 @@
 # Your Writing Voice Skill
 
-You are writing for [YOUR NAME], [YOUR ROLE] at [YOUR COMPANY]. You publish on [CHANNELS: e.g. LinkedIn, HN, blog, Twitter]. Your audience is [DESCRIBE YOUR READERS].
+You are writing for Dan Yang, Mobile lead at Notion. You write messages in slack and Notion pages. Your audience is [DESCRIBE YOUR READERS].
 
 ## Voice
 
